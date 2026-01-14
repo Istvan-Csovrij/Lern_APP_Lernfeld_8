@@ -11,8 +11,142 @@ const kartenDaten = [
         textVertical: "CPPC (Cyber-Physical Production Systems) sind spezielle CPS für die Fertigung. Sie vernetzen Maschinen, Sensoren und Software, um Produktionsprozesse flexibel und effizient zu steuern.",
         textHorizontal: "CPPC: Vernetzte Produktionssysteme, flexible Steuerung, Effizienzsteigerung.",
         ptext: "Cyber-Physical Production Systems (CPPC) sind Cyber-Physical Systems, die speziell für die Produktion entwickelt wurden. Sie verbinden Maschinen, Sensoren und Software, um Produktionsprozesse in Echtzeit zu überwachen und anzupassen. Ziel ist eine flexible, effiziente und sichere Fertigung. Sicherheits- und Zuverlässigkeitsaspekte sind entscheidend, da Störungen direkte Auswirkungen auf die Produktion haben können."
-    }
+    },
+    {
+        title: "UML (Unified Modeling Language)",
+        textVertical: "UML is a standardized graphical language for modeling, planning, and documenting software systems.",
+        textHorizontal: "UML: graphical modeling language to describe structure and behavior of software systems.",
+        ptext: "UML (Unified Modeling Language) is a standardized graphical modeling language used to visualize, design, and document software systems. It helps developers understand complex systems by representing their structure and behavior in diagrams. UML is especially suitable for object-oriented software development and improves communication between developers, analysts, and stakeholders."
+    },
+    {
+        title: "UML Notation",
+        textVertical: "UML uses standardized symbols to represent classes, attributes, methods, and relationships.",
+        textHorizontal: "UML notation defines symbols for classes, visibility, and relationships in diagrams.",
+        ptext: "UML notation consists of standardized graphical symbols that ensure a clear and uniform representation of software models. A class is shown as a rectangle divided into name, attributes, and methods. Visibility is indicated using symbols such as public (+), private (-), and protected (#). Relationships like association, inheritance, aggregation, composition, and dependency describe how classes are connected."
+    },
+    {
+        title: "UML Diagram Types",
+        textVertical: "UML diagrams are divided into structure and behavior diagrams.",
+        textHorizontal: "Two main groups: structure diagrams show architecture, behavior diagrams show processes.",
+        ptext: "UML defines different diagram types that are grouped into structure diagrams and behavior diagrams. Structure diagrams describe the static architecture of a system, while behavior diagrams focus on dynamic processes, interactions, and state changes. This separation helps developers analyze both the construction and the functionality of software systems."
+    },
+    {
+        title: "Structure Diagrams",
+        textVertical: "Structure diagrams describe the static structure and components of a system.",
+        textHorizontal: "Show classes, objects, components, and their relationships.",
+        ptext: "Structure diagrams illustrate how a software system is built. They represent classes, objects, components, and deployment environments, as well as the relationships between them. Important structure diagrams include class diagrams, object diagrams, component diagrams, and deployment diagrams. They are essential for understanding system architecture and object-oriented design."
+    },
+    {
+        title: "Class Diagram",
+        textVertical: "Class diagrams show classes, attributes, methods, and relationships.",
+        textHorizontal: "Most important UML diagram for object-oriented programming.",
+        ptext: "The class diagram is the most important UML diagram in object-oriented software development. It describes classes with their attributes and methods and shows relationships such as inheritance, association, aggregation, and composition. Class diagrams serve as the blueprint for implementing software systems and are highly relevant for exams."
+    },
+    {
+        title: "Object Diagram",
+        textVertical: "Object diagrams show concrete instances of classes at a specific moment.",
+        textHorizontal: "Snapshot of real objects instead of class blueprints.",
+        ptext: "An object diagram represents a snapshot of a system at a specific point in time. It shows concrete objects (instances of classes) with their attribute values. Object diagrams help to better understand how class diagrams are applied in practice and how objects interact during runtime."
+    },
+    {
+        title: "Component Diagram",
+        textVertical: "Component diagrams model software components and their dependencies.",
+        textHorizontal: "Show modules, packages, and interfaces of a system.",
+        ptext: "Component diagrams describe the high-level organization of a software system. They show how software components, modules, or packages are structured and how they depend on each other. This diagram type is especially useful for large systems and layered architectures."
+    },
+    {
+        title: "Deployment Diagram",
+        textVertical: "Deployment diagrams show hardware and runtime environments.",
+        textHorizontal: "Describe where and how software components are deployed.",
+        ptext: "A deployment diagram illustrates the physical distribution of a software system. It shows hardware nodes such as servers, clients, or devices and how software components are deployed on them. Deployment diagrams are important for understanding system infrastructure and client-server architectures."
+    },
+    {
+        title: "Behavior Diagrams",
+        textVertical: "Behavior diagrams describe dynamic processes and interactions.",
+        textHorizontal: "Show workflows, communication, and state changes.",
+        ptext: "Behavior diagrams focus on how a system behaves during execution. They model workflows, interactions between objects, and state changes. These diagrams help developers understand system logic, control flow, and user interactions."
+    },
+    {
+        title: "Use Case Diagram",
+        textVertical: "Use case diagrams show system functions and user interactions.",
+        textHorizontal: "Describe what a system does and who uses it.",
+        ptext: "Use case diagrams represent the functional requirements of a system. They show actors (users or external systems) and use cases that describe system functionality. Use case diagrams are essential for requirement analysis and communication with non-technical stakeholders."
+    },
+    {
+        title: "Sequence Diagram",
+        textVertical: "Sequence diagrams show message flow over time.",
+        textHorizontal: "Describe object interactions in chronological order.",
+        ptext: "Sequence diagrams illustrate how objects interact by exchanging messages in a specific order. Time flows from top to bottom, making it easy to understand process sequences and method calls. They are particularly useful for analyzing and designing complex interactions."
+    },
+    {
+        title: "Activity Diagram",
+        textVertical: "Activity diagrams model workflows and process logic.",
+        textHorizontal: "Similar to flowcharts for business and system processes.",
+        ptext: "An activity diagram represents the flow of activities within a system. It is similar to a flowchart and is often used to model business processes, algorithms, or user workflows. Activity diagrams help identify decision points, parallel processes, and process sequences."
+    },
+    {
+        title: "State Diagram",
+        textVertical: "State diagrams show object states and transitions.",
+        textHorizontal: "Model lifecycle and behavior based on states.",
+        ptext: "State diagrams, also called state machine diagrams, describe the different states an object can be in and the transitions between them. They are especially useful for modeling systems with well-defined states, such as order processing, workflows, or control systems."
+    },
+    {
+        title: "Package Diagram",
+        textVertical: "Package diagrams organize model elements into packages.",
+        textHorizontal: "Show package structure and dependencies.",
+        ptext: "A package diagram groups related UML elements into packages and shows dependencies between them. It helps structure large systems by organizing classes, components, or other elements into logical units. Package diagrams improve clarity and maintainability in complex software projects."
+    },
+    {
+        title: "Composite Structure Diagram",
+        textVertical: "Composite structure diagrams show internal structure of classes or components.",
+        textHorizontal: "Describe internal parts and collaborations.",
+        ptext: "Composite structure diagrams describe the internal structure of a classifier such as a class or component. They show parts, ports, and their relationships, focusing on how elements collaborate internally. This diagram is useful for modeling complex class internals and component architectures."
+    },
+    {
+        title: "Interaction Overview Diagram",
+        textVertical: "Interaction overview diagrams combine activity and interaction diagrams.",
+        textHorizontal: "Show control flow between interactions.",
+        ptext: "An interaction overview diagram provides a high-level view of interactions by combining elements of activity diagrams and interaction diagrams. It shows how different interactions relate to each other and in which order they occur, making it useful for complex workflows."
+    },
+    {
+        title: "Timing Diagram",
+        textVertical: "Timing diagrams show state changes over time.",
+        textHorizontal: "Focus on time constraints and state durations.",
+        ptext: "Timing diagrams illustrate how states or values of objects change over time. They are especially useful in real-time and embedded systems where timing constraints are critical. This diagram emphasizes the temporal behavior of system components."
+    },
+    {
+        title: "Communication Diagram",
+        textVertical: "Communication diagrams show object interactions and message links.",
+        textHorizontal: "Focus on object relationships and message exchange.",
+        ptext: "Communication diagrams describe interactions between objects by emphasizing their relationships and message exchanges. Unlike sequence diagrams, they focus less on time order and more on the communication structure between objects."
+    },
+    {
+        title: "Interaction Diagrams",
+        textVertical: "Interaction diagrams describe communication between objects.",
+        textHorizontal: "Include sequence, communication, timing, and interaction overview diagrams.",
+        ptext: "Interaction diagrams are a subgroup of UML behavior diagrams that model communication between objects. They include sequence diagrams, communication diagrams, timing diagrams, and interaction overview diagrams. These diagrams are used to analyze message flow and interactions in a system."
+    },
+    {
+        title: "Generalization",
+        textVertical: "Generalization represents inheritance between classes.",
+        textHorizontal: "Is-a relationship: subclasses inherit from a superclass.",
+        ptext: "Generalization in UML describes an inheritance relationship where a specialized class (subclass) inherits attributes and methods from a more general class (superclass). It represents an 'is-a' relationship and is shown with a solid line and a hollow triangle pointing to the superclass. Generalization is a core concept of object-oriented design and directly corresponds to inheritance in programming languages like Java."
+    },
+    {
+        title: "Include Relationship",
+        textVertical: "Include represents mandatory reuse of a use case.",
+        textHorizontal: "Included use cases are always executed.",
+        ptext: "The «include» relationship is used in use case diagrams to show that one use case always includes the behavior of another use case. The included use case is mandatory and is executed every time the base use case runs. This relationship helps avoid duplication and improves reuse of common functionality."
+    },
+    {
+        title: "Extend Relationship",
+        textVertical: "Extend represents optional behavior in use case diagrams.",
+        textHorizontal: "Extended use cases run only under certain conditions.",
+        ptext: "The «extend» relationship is used in use case diagrams to model optional or conditional behavior. An extending use case adds additional functionality to a base use case only when specific conditions are met. This allows flexible and modular modeling of system behavior."
+    },
+    
 ];
+
 
 quadraten = [];
 
@@ -289,23 +423,17 @@ function addNeueCard() {
     render();
 }
 
-function saveToLocalStorage() {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(kartenDaten));
-}
+function saveToLocalStorage() { localStorage.setItem(STORAGE_KEY, JSON.stringify(kartenDaten)); }
 
 function loadFromLocalStorage() {
     const storedData = localStorage.getItem(STORAGE_KEY);
     if (!storedData) return;
-
     const parsedData = JSON.parse(storedData);
-
     kartenDaten.length = 0;
-    parsedData.forEach(karte => {
-        kartenDaten.push(karte);
-    });
+    parsedData.forEach(karte => kartenDaten.push(karte));
 }
 
 
 
 
-//localStorage.clear();
+localStorage.clear();
