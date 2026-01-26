@@ -180,7 +180,7 @@ body {
 
 .ptexClass {
     position: relative;
-    width: 400px;
+    max-width: 285px;
     height: 280px;
     margin-left: 8px;
     margin-right: 8px;
@@ -446,7 +446,7 @@ body {
 }
 
 .blauKugel {
-    background-color: rgb(117, 117, 245);
+    background-color: rgb(253, 142, 38);
 }
 
 .themaClass {

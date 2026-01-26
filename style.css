@@ -181,7 +181,7 @@ body {
 
 .ptexClass {
     position: relative;
-    width: 400px;
+    max-width: 285px;
     height: 280px;
     margin-left: 8px;
     margin-right: 8px;
@@ -447,7 +447,8 @@ body {
 }
 
 .blauKugel {
-    background-color: rgb(117, 117, 245);
+    background-color: rgb(248, 99, 0);
+    border-radius: 2px;
 }
 
 .themaClass {
@@ -474,7 +475,7 @@ body {
 }
 
 .verticalAendernClass.blauKugel {
-    background-color: rgb(117, 117, 245);
+    background-color: #f87000;
     display: flex;
     justify-content: center;
     align-items: center;
